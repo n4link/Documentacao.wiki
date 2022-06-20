@@ -4,6 +4,9 @@
 A plataforma HIP n4link é a abordagem mais ampla de gerenciamento, monitoramento e transformação de integrações existentes no mercado, abrangendo assim vários protocolos de comunicação em um arquitetura hibrida de sistemas locais e em nuvem.  A navegação para administração das integrações é simples, intuitiva e amigável, para que mesmo o usuário final administre todos conectores existentes e também consiga criar novos.
 
 > ## Cadastro de serviços
+
+O cadastro de serviços é onde o usuário pode criar conectores e definir como irão se portar através da URL de origem, destino e conversão de parâmetros.
+
 ### Gerenciamento
 
 Através do gerenciamento de serviços, é possível termos a visualização de dados de performance em formato gráfico nos quais mostram os resultados de desempenho das integrações dos conectores e suas requisições de sucessos e falhas.
