@@ -4,19 +4,37 @@
 A plataforma HIP n4link é a abordagem mais ampla de gerenciamento, monitoramento e transformação de integrações existentes no mercado, abrangendo assim vários protocolos de comunicação em um arquitetura hibrida de sistemas locais e em nuvem.  A navegação para administração das integrações é simples, intuitiva e amigável, para que mesmo o usuário final administre todos conectores existentes e também consiga criar novos.
 
 > ## Cadastro de serviços
-* Gerenciamento
+### Gerenciamento
 
-![Gerenciamento de dashboards](https://lh3.googleusercontent.com/1j_XVxrODldMLoCvbaIJJCoauyeKApxvFQuRzXyUObfhT7BEG7y8Ebqdja8AziPRLttpW64=s170)
-![Gerenciamento de dashboards](https://lh3.googleusercontent.com/NRPORhuj1YLRHOuEm9GjsAPwdUtCJmB-D0NqSoXuteCVv0cOcFC3_xvU8qwnxqR9bdhhuw=s152)
+Através do gerenciamento de serviços, é possível termos a visualização de dados de performance em formato gráfico nos quais mostram os resultados de desempenho das integrações dos conectores e suas requisições de sucessos e falhas.
 
-* Organização
+![gerenciamento de dashboards](https://user-images.githubusercontent.com/106606084/174619373-7c89ee63-44ab-4c96-b302-8376a9da146b.png)
+![gerenciamento de dashboards](https://user-images.githubusercontent.com/106606084/174619441-a606bd97-15b9-4e0f-b6bf-7ec4cf59c792.png)
 
-![Organização dos conectores](https://lh3.googleusercontent.com/Vb1S9Z5B4VxYMWbcb-UCVndTdVF4wnRnNYdY0bcK2TwKRdRN_aYHYXyuVhnZibW993c2=s160)
+***
 
-* Monitoramento
+### Organização
 
-![Acompanhamento de layout dos conectores ](https://lh3.googleusercontent.com/7B6yS85n_WVxYB9HhF2l_sXK70rkFTHjAZLK98gJas9-YxYRTFtrvUIzRYh6VPaH_nev=s160)
+A organização se trata da maneira na qual os conectores se dispõe no sistema.
 
-* Governança
+![Organização dos conectores](https://user-images.githubusercontent.com/106606084/174619709-159b669c-fa26-4581-8c81-7e302e493ea4.png)
 
-![Governança dos conectores](https://lh3.googleusercontent.com/BZRBWoDIAljTdWWGBCxA07_fbNzogXjnET6DzDtIzTn50MmZqBMXFZQ9PX4iaWu0ksQPsA=s169)
+
+***
+
+
+### Monitoramento
+
+Com o monitoramento dos conectores é possível analisar como as requisições de suas integrações se portam.
+
+![Acompanhamento de layout dos conectores](https://user-images.githubusercontent.com/106606084/174620066-ee0cd83b-48c0-49a4-8c93-92a4da7d9fef.png)
+
+
+***
+
+
+### Governança
+
+Através da governança conseguimos fazer a definição de qual versão do conector utilizar para que tenha sucesso na sua requisição. 
+
+![Governança dos conectores](https://user-images.githubusercontent.com/106606084/174620211-a1f5bc60-87a2-4efc-9c9a-cf098884538b.png)
