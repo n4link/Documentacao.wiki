@@ -1,0 +1,1 @@
+detalhar os protocolos de segurança
