@@ -1,5 +1,5 @@
-> Configurando uma API ouvinte no n4link
-### Cada cliente possui uma API Key, no qual será utilizada no header da requisição para chegar a plataforma;
+### Configurando uma API ouvinte no n4link
+> Cada cliente possui uma API Key, no qual será utilizada no header da requisição para chegar a plataforma;
 * Primeiro, para criar a API ouvinte, marque a opção como na imagem abaixo e preencha os campos com os dados necessários do layout para configurar o conector:
 
 ![api](https://user-images.githubusercontent.com/106606084/180029163-9d431c1d-8982-4ac0-9e9c-8e1d896e7371.png)
@@ -7,8 +7,8 @@
 
 ***
 
-> Executando a API ouvinte via Postman
-### Para testarmos o funcionamento da API, utilizamos a ferramenta que dá suporte à documentação das requisições feitas, o Postman;
+### Executando a API ouvinte via Postman
+> Para testarmos o funcionamento da API, utilizamos a ferramenta que dá suporte à documentação das requisições feitas, o Postman;
 * Preencha a URL do método GET do Postman para iniciar a requisição.
 * Esse dados encontramos no layout do seu respectivo conector.
 
