@@ -1,4 +1,4 @@
-###  Criando conexão via Rest
+### Cadastro de novo serviço
 > Para criar um conector via Rest, basta seguir os seguintes passos como demonstrado abaixo:
 
 * Na tela de cadastro de serviços, na parte superior da tela, clicar em "Novo Serviço";
