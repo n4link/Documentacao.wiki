@@ -14,9 +14,13 @@
 
 ![ouvinte](https://user-images.githubusercontent.com/106606084/180036625-a60b75cf-2bad-4621-83a8-29881c0d1b68.png)
 
+***
+
 * O segundo passo é preencher os parâmetros de consulta selecionando a opção "Authorization" e no campo "Value", inserir a sua API key e envie a sua requisição;
 
 ![aut](https://user-images.githubusercontent.com/106606084/180038948-21915b4d-f468-4599-8f00-906cdc6cc75a.png)
+
+***
 
 * Com isso, você terá no campo "body" a resposta da sua requisição;
 
