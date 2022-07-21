@@ -2,7 +2,7 @@
 > Cada cliente possui uma API Key, no qual será utilizada no header da requisição para chegar a plataforma;
 * Primeiro, para criar a API ouvinte, marque a opção como na imagem abaixo e preencha os campos com os dados necessários do layout para configurar o conector:
 
-![layu](https://user-images.githubusercontent.com/106606084/180326340-94ec9ff7-20b9-4871-99f4-772c42bd62be.png)
+![layu](https://user-images.githubusercontent.com/106606084/180326661-012dac87-b5ca-48a5-9354-e8ca2cf8d930.png)
 
 ***
 
