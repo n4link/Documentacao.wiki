@@ -1,9 +1,21 @@
+### Cadastro de conector via banco de dados
 > Para a criação de um conector via banco de dados, basta ir em "Cadastro de banco" no seu menu lateral, e depois em "Novo serviço".
 
 ![menu](https://user-images.githubusercontent.com/106606084/180650795-cadfcbb5-902f-4eb6-9ac5-ed5b5325cd95.png)
 
 ***
 
-> Com isso, preencha os campos necessários, como mostra a imagem abaixo;
+> Para a coleta dos dados da origem, preencha os campos necessários, como mostra a imagem abaixo;
+* Pode inserir uma Query ou uma procedure.
 
 ![banco](https://user-images.githubusercontent.com/106606084/180651151-16853297-d4a8-474c-bb69-44a087e72165.png)
+
+***
+
+> Ao lado, na conversão de parâmetros, deverá inserir os dados que serão tratados, e se necessário criar funções para os mesmos.
+
+![para](https://user-images.githubusercontent.com/106606084/180652100-8790f841-34ce-4d80-b760-19facdb64d29.png)
+
+***
+
+> Por fim, insira os dados do destino, e salve o layout.
