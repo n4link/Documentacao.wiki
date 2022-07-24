@@ -1,1 +1,0 @@
-# como funciona conector via API
