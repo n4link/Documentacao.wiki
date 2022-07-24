@@ -23,3 +23,13 @@
 
 ![destino](https://user-images.githubusercontent.com/106606084/180652401-3a99ee5a-43b3-46db-98fb-c89327abc455.png)
 
+* Quando na query do destino é mostrado os dados com chaves duplas {{}}, significa que os mesmos estão vindos da origem;
+
+![query](https://user-images.githubusercontent.com/106606084/180652737-cb7c1cf1-e6ea-4cdd-bebb-019d3af6b67e.png)
+
+* Quando na query do destino é mostrado os dados com pipe pipe || ||, significa que está pegando as funções dos parâmetros;
+
+![quer](https://user-images.githubusercontent.com/106606084/180652884-d27a4855-b2a3-496e-b976-f2963e89659d.png)
+
+
+
