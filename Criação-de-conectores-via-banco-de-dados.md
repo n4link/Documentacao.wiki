@@ -19,3 +19,6 @@
 ***
 
 > Por fim, insira os dados do destino, e salve o layout.
+
+![destino](https://user-images.githubusercontent.com/106606084/180652401-3a99ee5a-43b3-46db-98fb-c89327abc455.png)
+
